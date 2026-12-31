@@ -1,0 +1,2012 @@
+{
+  "names": [
+    "Alex",
+    "Blair",
+    "Casey",
+    "Drew",
+    "Ellis",
+    "Frankie",
+    "Jordan",
+    "Morgan",
+    "Quinn",
+    "Reese",
+    "Sasha",
+    "Toby",
+    "Rowan",
+    "Harper",
+    "Jules",
+    "Kit",
+    "Logan",
+    "Noor",
+    "Parker",
+    "Remy",
+    "Wren",
+    "Marlowe",
+    "Indigo",
+    "Bellamy",
+    "Arden",
+    "Lennox",
+    "Emery",
+    "Hollis",
+    "Darby",
+    "Ainsley",
+    "Peregrine",
+    "Fen",
+    "Ozzie",
+    "Linden",
+    "Sidney",
+    "Avery"
+  ],
+  "case": {
+    "title": "The Missing Starling Sapphire",
+    "crime": "the theft of the Starling Sapphire",
+    "culprit_word": "thief",
+    "premise": "The Starling Sapphire vanished from the museum after closing. {count} people were still in the building that night, each for their own strange reason. We know the thief acted alone and {conventions}. Somewhere in this building is a story, and only you can write it.",
+    "traits": {
+      "scarf": {
+        "values": [
+          "red",
+          "blue"
+        ],
+        "convention": "wore their usual scarf",
+        "clues": [
+          "By {spot}, a few {value} woollen threads, torn from a scarf in a hurry.",
+          "On the floor near {spot}: a tuft of {value} wool, the kind that comes off a scarf."
+        ],
+        "looks": "a {value} scarf around their neck",
+        "thief": "the thief wore a {value} scarf",
+        "has": "wears a {value} scarf"
+      },
+      "gloves": {
+        "values": [
+          "leather",
+          "cotton"
+        ],
+        "convention": "wore their own gloves",
+        "clues": [
+          "On the wall by {spot}: smudges with the grain of {value} gloves, as if someone steadied themselves in the dark.",
+          "A fingertip torn from a {value} glove lies by {spot}."
+        ],
+        "looks": "{value} gloves sticking out of a coat pocket",
+        "thief": "the thief wore {value} gloves",
+        "has": "wears {value} gloves"
+      },
+      "perfume": {
+        "values": [
+          "lavender",
+          "sandalwood"
+        ],
+        "convention": "wore their usual scent",
+        "clues": [
+          "Near {spot}, the air still smells faintly of {value}: someone's scent, not long gone.",
+          "By {spot}, a breath of {value}, as if someone stood there a while."
+        ],
+        "looks": "a faint scent of {value}",
+        "thief": "the thief wears {value}",
+        "has": "wears {value}"
+      },
+      "key": {
+        "values": [
+          "brass",
+          "silver"
+        ],
+        "convention": "used their own registered key",
+        "clues": [
+          "Bright {value} scratches by {spot}, where someone's key slipped in the dark.",
+          "By {spot} lies a tiny flake of {value}, scraped off a key."
+        ],
+        "looks": "a {value} key on a lanyard",
+        "thief": "the thief has a {value} key",
+        "has": "has a {value} key"
+      },
+      "shoes": {
+        "values": [
+          "trainers",
+          "brogues"
+        ],
+        "convention": "came across the yard in their own shoes",
+        "clues": [
+          "On the floor by {spot}: wet prints of {value}, still drying.",
+          "In the grime by {spot}, the clear print of {value}."
+        ],
+        "looks": "{value} on their feet",
+        "thief": "the thief wore {value}",
+        "has": "wears {value}"
+      },
+      "umbrella": {
+        "values": [
+          "black",
+          "tartan"
+        ],
+        "convention": "came in out of the rain with their own umbrella",
+        "clues": [
+          "By {spot}, a puddle and a broken spoke from a {value} umbrella.",
+          "A few threads of a {value} umbrella lie by {spot}, where someone shook it dry."
+        ],
+        "looks": "a {value} umbrella hooked over one arm",
+        "thief": "the thief carried a {value} umbrella",
+        "has": "carries a {value} umbrella"
+      },
+      "hair": {
+        "values": [
+          "ginger",
+          "grey"
+        ],
+        "convention": "went bare-headed",
+        "clues": [
+          "By {spot} lies a single long {value} hair.",
+          "A few long {value} hairs are caught near {spot}."
+        ],
+        "looks": "{value} hair",
+        "thief": "the thief has {value} hair",
+        "has": "has {value} hair"
+      }
+    },
+    "record": {
+      "place": "security office",
+      "clues": [
+        "The door log shows the {alibi_place} was locked and empty from nine until eleven.",
+        "The night guard's clipboard notes that the {alibi_place} was locked and empty on every round after nine.",
+        "The alarm panel's printout says the {alibi_place} was locked and empty from half past eight until midnight."
+      ]
+    },
+    "herrings": [
+      {
+        "clue": "A pawn-shop ticket made out to {name}, dated this afternoon, tucked behind a radiator.",
+        "secret": "I pawned my grandmother's ring this afternoon to pay the rent. It has nothing to do with the sapphire, and I would rather nobody here knew."
+      },
+      {
+        "clue": "A jeweller's letter addressed to {name}, quoting a price for 'one cut stone, deep colour, old setting'.",
+        "secret": "That letter is about my mother's brooch. I wanted to know what it was worth before I sold it. Yes, it is a sapphire. It is not that one."
+      },
+      {
+        "clue": "A bus ticket to the coast for tonight, in {name}'s name, folded very small.",
+        "secret": "I was going to leave tonight. Quit, without telling anyone. I lost my nerve. That is all that ticket means."
+      },
+      {
+        "clue": "A note in {name}'s handwriting, screwed up and thrown at a bin: 'Tonight or never.'",
+        "secret": "Tonight or never was about asking someone to marry me. I did not ask. I did not steal anything either."
+      },
+      {
+        "clue": "A receipt made out to {name} for 'one replica sapphire, glass, very convincing'.",
+        "secret": "The replica is for my nephew's school play. He is playing a jewel thief. I know how that looks."
+      },
+      {
+        "clue": "A sketchbook with {name}'s name in it, open at a careful drawing of the sapphire's case, with measurements.",
+        "secret": "I draw everything I see. I have four hundred sketches of fire extinguishers too. Do you want to see them?"
+      }
+    ],
+    "hideouts": [
+      {
+        "where": "It is in the skip in the loading yard, wrapped in a rag.",
+        "place": "loading yard",
+        "found": "Wrapped in a cleaning rag at the bottom of the skip, the Starling Sapphire catches the light of your torch."
+      },
+      {
+        "where": "Look inside the hollow book on the staff room shelf.",
+        "place": "staff room",
+        "found": "Inside a hollowed-out copy of 'Gemstones of the World' on the staff room shelf: the Starling Sapphire."
+      },
+      {
+        "where": "It is taped under the mop bucket in the service hall.",
+        "place": "service hall",
+        "found": "Taped to the underside of a mop bucket, wrapped in a duster: the Starling Sapphire."
+      },
+      {
+        "where": "It never left the gallery. It is behind the loose skirting board by the case.",
+        "place": "gallery",
+        "found": "Behind a loose skirting board, an arm's length from the empty case: the Starling Sapphire. It never left the room."
+      }
+    ],
+    "slips": [
+      "All right. I was not in the {alibi_place} the whole time. I stepped out for a while, for some air. That is all.",
+      "Fine. I left the {alibi_place} for a bit. I needed a cigarette. Is that a crime now?",
+      "I may have gone out of the {alibi_place} for a few minutes. I was looking for a phone signal.",
+      "Fine. I was not in the {alibi_place} the whole evening. I went for a walk. Museums make me restless."
+    ],
+    "twists": [
+      {
+        "text": "The lights die across the whole museum. For a long minute there is only the rain, and someone breathing near the gallery doors. Then the generator coughs back to life."
+      },
+      {
+        "text": "A guard marches {herring} back in from the loading yard: they were trying to slip out before the questioning was over.",
+        "move": "herring",
+        "to": "security office"
+      },
+      {
+        "text": "An unsigned note is pushed under the staff room door: 'Ask {herring} what they did this afternoon.'"
+      },
+      {
+        "text": "The director phones from home. The insurers want a name by morning, and the newspapers already have the story."
+      },
+      {
+        "text": "The storm takes out the phone lines. Nobody leaves the building until dawn, and everybody knows it."
+      },
+      {
+        "text": "In the gallery, the alarm on the empty case goes off by itself, shrieks for ten seconds, and stops."
+      },
+      {
+        "text": "The fire alarm goes off. Everyone files out into the rain and stands in the yard, counting each other twice. When it stops, nobody goes back quite where they were.",
+        "move": "everyone",
+        "to": "shuffle"
+      },
+      {
+        "text": "{someone} faints in the corridor and, coming round, insists they saw a lady in a ruff walk straight through the gallery wall. They are helped to the staff room to lie down.",
+        "move": "someone",
+        "to": "staff room"
+      },
+      {
+        "text": "A pigeon gets in through the skylight and will not leave the gallery. Everyone has an opinion about it."
+      },
+      {
+        "text": "{someone} starts crying in the staff room and will not say why. Then they stop, and pretend it never happened.",
+        "move": "someone",
+        "to": "staff room"
+      }
+    ],
+    "endings": {
+      "confession": "All right. I took it. {reason} {where}",
+      "thin": [
+        "{name} folds their arms and says nothing. Without a confession, the sapphire stays hidden.",
+        "{name} asks for a lawyer, and gets one before the kettle has boiled. The sapphire stays lost."
+      ],
+      "wrong": [
+        "By morning {culprit} has handed in their notice and taken the first train north. The sapphire is never seen again.",
+        "{culprit} works the rest of the week as if nothing happened. On Friday, a sapphire very like the Starling is sold in Antwerp.",
+        "Months later a postcard arrives from Lisbon, unsigned, with a drawing of a blue stone on the back."
+      ]
+    },
+    "lie": "I saw {name} near the gallery around ten. I thought nothing of it at the time.",
+    "visits": [
+      {
+        "role": "A taxidermist",
+        "reason": "to re-stuff the moth-eaten polar bear before Monday's school visit",
+        "place": "natural history wing",
+        "doing": "up to the elbows in the polar bear",
+        "hideout": {
+          "where": "It is inside the polar bear. Where the left lung would be.",
+          "place": "natural history wing",
+          "found": "Deep in the polar bear's stuffing, where its left lung would be: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The polar bear stands half-unstuffed on a dust sheet, tufts of fur drifting across the floor. A hundred glass eyes watch from the cases."
+          ],
+          "spots": [
+            "the polar bear's paw",
+            "the beetle cabinet"
+          ],
+          "aliases": [
+            "natural history",
+            "polar bear"
+          ]
+        }
+      },
+      {
+        "role": "A celebrity medium",
+        "reason": "to hold a séance, at the director's request, for the museum's resident ghost",
+        "place": "Egyptian room",
+        "doing": "holding a séance among the mummies",
+        "hideout": {
+          "where": "It is in the third canopic jar from the left. The ghost told me to put it there.",
+          "place": "Egyptian room",
+          "found": "In the third canopic jar from the left, wrapped in ancient linen: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Candles in a circle on the floor, burnt down to stubs, and a spirit board among the mummies. The air smells of old linen."
+          ],
+          "spots": [
+            "the lid of the nearest sarcophagus",
+            "the mummy case"
+          ],
+          "aliases": [
+            "Egyptian",
+            "mummies"
+          ]
+        }
+      },
+      {
+        "role": "A competitive jigsaw champion",
+        "reason": "to finish the forty-thousand-piece Bayeux Tapestry puzzle for the new exhibition",
+        "place": "tapestry room",
+        "doing": "on piece thirty-one thousand and something",
+        "hideout": {
+          "where": "It is under the jigsaw. Piece thirty-one thousand and six never fitted anyway.",
+          "place": "tapestry room",
+          "found": "Under the half-finished tapestry jigsaw, filling the gap of a missing piece: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "A jigsaw the length of a bus covers three tables, a third of the Bayeux Tapestry still missing. Someone has sorted the sky pieces into teacups."
+          ],
+          "spots": [
+            "the edge of the jigsaw table",
+            "the rope around the tapestry"
+          ],
+          "aliases": [
+            "tapestry",
+            "jigsaw"
+          ]
+        }
+      },
+      {
+        "role": "The museum's beekeeper",
+        "reason": "to check the rooftop hives before the storm",
+        "place": "roof garden",
+        "doing": "talking the bees through the thunder",
+        "hideout": {
+          "where": "It is in the second hive. The bees are guarding it.",
+          "place": "roof garden",
+          "found": "In the second hive on the roof, under a slab of honeycomb and one very cross bee: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Wind, rain and the low, offended hum of beehives. The city glitters past the parapet, and the gallery skylight glows below your feet."
+          ],
+          "spots": [
+            "the second hive",
+            "the parapet"
+          ],
+          "aliases": [
+            "rooftop",
+            "hives",
+            "beehives"
+          ]
+        }
+      },
+      {
+        "role": "A clock restorer",
+        "reason": "to wind all three hundred and twelve clocks before the clocks go back",
+        "place": "clock room",
+        "doing": "winding clocks, one after another",
+        "hideout": {
+          "where": "It is inside the grandfather clock. The one that never chimes.",
+          "place": "clock room",
+          "found": "Behind the pendulum of the grandfather clock that never chimes: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Three hundred and twelve clocks tick, not quite together. Every few seconds one of them chimes the wrong hour."
+          ],
+          "spots": [
+            "the grandfather clock that never chimes",
+            "the cuckoo clock cabinet"
+          ],
+          "aliases": [
+            "clocks"
+          ]
+        }
+      },
+      {
+        "role": "A children's entertainer",
+        "reason": "to rehearse a magic show for tomorrow's birthday party",
+        "place": "dinosaur hall",
+        "doing": "practising card tricks under the T. rex",
+        "hideout": {
+          "where": "It is in the T. rex's mouth. Nobody ever looks up.",
+          "place": "dinosaur hall",
+          "found": "Wedged between two of the T. rex's back teeth, twelve feet up: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The T. rex looms out of the dark with a party hat on its skull. A folding table under it holds a top hat, a deck of cards and a very tired rabbit."
+          ],
+          "spots": [
+            "the railing under the T. rex",
+            "the triceratops"
+          ],
+          "aliases": [
+            "dinosaur",
+            "dinosaurs",
+            "T. rex"
+          ]
+        }
+      },
+      {
+        "role": "An organist",
+        "reason": "to practise for Saturday's gala on the museum's steam-powered organ",
+        "place": "music room",
+        "doing": "playing the steam organ",
+        "hideout": {
+          "where": "It is in the organ. Low C. That is why it sounded wrong all night.",
+          "place": "music room",
+          "found": "Inside the pipe for low C of the steam organ: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The steam organ hisses quietly to itself, pipes up to the ceiling. Sheet music lies everywhere, as if it had exploded."
+          ],
+          "spots": [
+            "the organ bench",
+            "the music stand"
+          ],
+          "aliases": [
+            "organ"
+          ]
+        }
+      },
+      {
+        "role": "A planetarium operator",
+        "reason": "to run the late star show, for an audience of exactly nobody",
+        "place": "planetarium",
+        "doing": "running the star show",
+        "hideout": {
+          "where": "It is in the projector. It makes a lovely star.",
+          "place": "planetarium",
+          "found": "Inside the planetarium projector, throwing one deep star onto the dome: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The dome is full of slow stars. Two hundred empty seats tilt back towards them, and the projector hums like a fridge."
+          ],
+          "spots": [
+            "the star projector",
+            "the back row of seats"
+          ],
+          "aliases": []
+        }
+      },
+      {
+        "role": "A sword-swallower from the visiting circus exhibition",
+        "reason": "to rehearse with the antique sabres",
+        "place": "circus exhibition",
+        "doing": "practising with the antique sabres",
+        "hideout": {
+          "where": "It is in the cannon. The one they used to fire people out of.",
+          "place": "circus exhibition",
+          "found": "Inside the circus exhibition's cannon, the one they used to fire people from: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Faded posters of the Great Zamboni, a cannon painted in stripes and a rack of antique sabres, one of them missing."
+          ],
+          "spots": [
+            "the rack of sabres",
+            "the human cannonball's cannon"
+          ],
+          "aliases": [
+            "circus"
+          ]
+        }
+      },
+      {
+        "role": "A translator of dead languages",
+        "reason": "to decipher a cursed clay tablet that arrived this morning",
+        "place": "reading room",
+        "doing": "deciphering the tablet",
+        "hideout": {
+          "where": "It is in the tablet's crate, under the straw. The curse can look after it.",
+          "place": "reading room",
+          "found": "Under the straw in the cursed tablet's crate: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Lamps with green shades, long tables and absolute silence. In a nest of straw, a clay tablet sits under a sign: DO NOT READ ALOUD."
+          ],
+          "spots": [
+            "the crate of the cursed tablet",
+            "the reading lamp"
+          ],
+          "aliases": [
+            "library"
+          ]
+        }
+      },
+      {
+        "role": "An assessor from the sapphire's own insurers",
+        "reason": "to value the Starling Sapphire, tonight of all nights",
+        "place": "board room",
+        "doing": "going through the valuation papers",
+        "hideout": {
+          "where": "It is sewn into the lining of my briefcase.",
+          "place": "board room",
+          "found": "Sewn into the lining of a battered briefcase in the board room: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "A long table, twelve high-backed chairs and a portrait of every director, each more disappointed than the last. Valuation papers cover one end of the table."
+          ],
+          "spots": [
+            "the long table",
+            "the director's chair"
+          ],
+          "aliases": [
+            "boardroom"
+          ]
+        }
+      },
+      {
+        "role": "A sculptor",
+        "reason": "to cast a bronze of the director's dog for the foyer",
+        "place": "sculpture workshop",
+        "doing": "pouring bronze",
+        "hideout": {
+          "where": "It is inside the dog. The bronze one. Where its heart would be.",
+          "place": "sculpture workshop",
+          "found": "Inside the still-warm bronze dog, right where its heart would be: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The kiln ticks as it cools. A bronze dog, still warm, sits in a pit of sand looking pleased with itself."
+          ],
+          "spots": [
+            "the bronze dog",
+            "the casting pit"
+          ],
+          "aliases": [
+            "sculpture",
+            "workshop",
+            "kiln"
+          ]
+        }
+      },
+      {
+        "role": "A mime",
+        "reason": "to rehearse a silent tribute to the museum's founder",
+        "place": "theatre",
+        "doing": "rehearsing on the empty stage",
+        "hideout": {
+          "where": "It is in the prop trunk on the stage. Under the striped shirts.",
+          "place": "theatre",
+          "found": "In the prop trunk on the theatre stage, under a pile of striped shirts: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "An empty stage under a single work light. The seats creak by themselves, and a prop trunk stands open in the wings."
+          ],
+          "spots": [
+            "the prop trunk",
+            "the stage curtain"
+          ],
+          "aliases": []
+        }
+      },
+      {
+        "role": "A pastry chef",
+        "reason": "to bake four hundred sapphire-coloured macarons for tomorrow's gala",
+        "place": "café",
+        "doing": "piping macarons",
+        "hideout": {
+          "where": "It is in the macarons. One of four hundred. Good luck.",
+          "place": "café",
+          "found": "Baked into the two hundred and thirteenth macaron on the café counter: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Four hundred macarons cool on wire racks in perfect rows. The coffee machine sighs."
+          ],
+          "spots": [
+            "the café counter",
+            "the racks of macarons"
+          ],
+          "aliases": [
+            "cafe",
+            "macarons"
+          ]
+        }
+      },
+      {
+        "role": "A forgery expert",
+        "reason": "to test whether the museum's prized Rembrandt is a fake",
+        "place": "restoration studio",
+        "doing": "checking the Rembrandt under ultraviolet",
+        "hideout": {
+          "where": "It is taped behind the Rembrandt. Fitting, really.",
+          "place": "restoration studio",
+          "found": "Taped behind the canvas of the Rembrandt: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "The Rembrandt glows a strange green under an ultraviolet lamp. Solvents, swabs and a magnifying glass the size of a dinner plate."
+          ],
+          "spots": [
+            "the easel under the lamp",
+            "the Rembrandt's frame"
+          ],
+          "aliases": [
+            "restoration",
+            "studio",
+            "Rembrandt"
+          ]
+        }
+      },
+      {
+        "role": "An ornithologist",
+        "reason": "to count the stuffed birds, after a complaint that one of them had moved",
+        "place": "aviary wing",
+        "doing": "counting stuffed birds",
+        "hideout": {
+          "where": "It is in the dodo. Of course it is in the dodo.",
+          "place": "aviary wing",
+          "found": "Inside the museum's only dodo: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Stuffed birds on every branch of a plaster tree, all looking the same way. The dodo stands alone in its case, looking unconvinced."
+          ],
+          "spots": [
+            "the dodo's case",
+            "the perch of the stuffed owl"
+          ],
+          "aliases": [
+            "aviary",
+            "dodo"
+          ]
+        }
+      },
+      {
+        "role": "A night cleaner of forty years",
+        "reason": "to polish the armour, as every Thursday since before you were born",
+        "place": "armoury",
+        "doing": "polishing the armour",
+        "hideout": {
+          "where": "It is in the gauntlet of the left-hand suit of armour.",
+          "place": "armoury",
+          "found": "Clutched in the gauntlet of the left-hand suit of armour: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Suits of armour line the walls, polished until they show your face. A tin of polish and a stack of soft cloths wait by the left-hand suit."
+          ],
+          "spots": [
+            "the left-hand suit of armour",
+            "the rack of halberds"
+          ],
+          "aliases": [
+            "armory",
+            "armour"
+          ]
+        }
+      },
+      {
+        "role": "An archivist",
+        "reason": "to catalogue a donation of four hundred hats",
+        "place": "archive",
+        "doing": "cataloguing the hats",
+        "hideout": {
+          "where": "It is in the hat box marked 'fezzes, assorted'.",
+          "place": "archive",
+          "found": "In a hat box marked 'fezzes, assorted', inside the third fez: the Starling Sapphire."
+        },
+        "room": {
+          "descriptions": [
+            "Rolling shelves, a ladder on wheels and four hundred hats in four hundred boxes. Somebody has been trying them on."
+          ],
+          "spots": [
+            "the hat boxes",
+            "the rolling shelves"
+          ],
+          "aliases": [
+            "archives"
+          ]
+        }
+      }
+    ],
+    "temperaments": [
+      {
+        "manner": "refers to themselves in the third person, like a sports commentator",
+        "entrance": "They are giving a running commentary on their own breathing.",
+        "deflect": [
+          "{name} has no comment on that. {name} is focused.",
+          "Ooh, a tricky one for {name}. No answer from {name} tonight."
+        ]
+      },
+      {
+        "manner": "answers every question with another question",
+        "entrance": "They look at you as if you were the one with explaining to do.",
+        "deflect": [
+          "Why would you ask me that? Why would anyone?",
+          "Does it matter? Does anything, really?"
+        ]
+      },
+      {
+        "manner": "relentlessly cheerful, even about terrible things",
+        "entrance": "They wave at you as if this were a birthday party.",
+        "deflect": [
+          "No idea! Isn't that wonderful? I love a mystery!",
+          "Haven't a clue, but what a lovely question."
+        ]
+      },
+      {
+        "manner": "convinced the museum is haunted, and keeps apologising to the exhibits",
+        "entrance": "They are whispering an apology to a suit of armour.",
+        "deflect": [
+          "Shh. They are listening. Not in front of them.",
+          "Sorry, sorry, not you, I was talking to the vase. No, I don't know."
+        ]
+      },
+      {
+        "manner": "treats the interview as an audition for a crime drama",
+        "entrance": "They strike a pose in the doorway and hold it.",
+        "deflect": [
+          "My character simply would not know that. Was that too much?",
+          "Dramatic pause. ...I cannot say."
+        ]
+      },
+      {
+        "manner": "whispers everything, as if the whole museum were a library",
+        "entrance": "They raise a finger to their lips as you come in.",
+        "deflect": [
+          "I really couldn't say. Not so loud.",
+          "No. And please, keep your voice down."
+        ]
+      },
+      {
+        "manner": "relates everything back to their late grandmother",
+        "entrance": "They are clutching a locket and smiling at it.",
+        "deflect": [
+          "Nan always said: never answer a question you don't understand.",
+          "Nan would have known. Nan knew everything."
+        ]
+      },
+      {
+        "manner": "utterly deadpan. Nothing has ever surprised them",
+        "entrance": "They look at you the way a cat looks at rain.",
+        "deflect": [
+          "No.",
+          "Don't know. Don't mind not knowing."
+        ]
+      },
+      {
+        "manner": "paranoid, and suspects the detective of the theft",
+        "entrance": "They are watching your hands, not your face.",
+        "deflect": [
+          "Funny you should ask. Where were you, Detective?",
+          "Nothing, until I see some identification."
+        ]
+      },
+      {
+        "manner": "competitive about everything, including being questioned",
+        "entrance": "They are timing something on their watch.",
+        "deflect": [
+          "Ask me a harder one. Go on.",
+          "Pass. But I bet I am answering faster than the others."
+        ]
+      },
+      {
+        "manner": "pedantic, and corrects the detective's grammar",
+        "entrance": "They are straightening a crooked label on a display case.",
+        "deflect": [
+          "Imprecise question. Imprecise answer: no idea.",
+          "It is 'whom', Detective. And I don't know."
+        ]
+      },
+      {
+        "manner": "speaks in rhyme when nervous, and is always nervous",
+        "entrance": "They are humming something that almost rhymes.",
+        "deflect": [
+          "I cannot say, I'm sorry, no, that's just a thing I do not know.",
+          "I've not a clue, I swear it's true."
+        ]
+      },
+      {
+        "manner": "keeps nodding off mid-sentence",
+        "entrance": "They are asleep on a bench, upright, with their eyes half open.",
+        "deflect": [
+          "Hm? Sorry, I was... what was the question?",
+          "I don't... know. Sorry. Long day."
+        ]
+      },
+      {
+        "manner": "flirts outrageously with everyone, the detective included",
+        "entrance": "They wink at you before you have said a word.",
+        "deflect": [
+          "For you, Detective, I would invent an answer. But I won't.",
+          "Ask me that again over dinner."
+        ]
+      },
+      {
+        "manner": "nervous and talkative",
+        "entrance": "They are fiddling with a button that has already come off.",
+        "deflect": [
+          "I, I really couldn't say. Is there something else? I could make tea.",
+          "I don't know anything about that, honestly."
+        ]
+      },
+      {
+        "manner": "proud and cutting",
+        "entrance": "They are examining a portrait as if it owed them money.",
+        "deflect": [
+          "I fail to see how that concerns me.",
+          "You will have to do better than that, Detective."
+        ]
+      },
+      {
+        "manner": "speaks only in the language of the sea, like an old sailor",
+        "entrance": "They are standing with their feet apart, as if the floor might roll.",
+        "deflect": [
+          "Couldn't tell you, matey. Fog's too thick on that one.",
+          "Ask the tide. I don't know."
+        ]
+      },
+      {
+        "manner": "insists on doing everything slowly and with great ceremony",
+        "entrance": "They are folding a handkerchief into eighths.",
+        "deflect": [
+          "One does not rush an answer. One does not have one, either.",
+          "Patience, Detective. Also: no."
+        ]
+      }
+    ],
+    "pasts": [
+      "I was raised in a lighthouse by two aunts who only spoke to each other in semaphore. I still flinch at flags.",
+      "I was a stage magician's assistant for nine years, until the disappearing trick went wrong and the magician never came back.",
+      "I won the national yodelling championship at fourteen and lost it at fifteen. I have never really recovered.",
+      "I was struck by lightning in this very museum. Twice. On the same afternoon.",
+      "I used to be a professional mourner. You would be amazed what people pay you to cry at a stranger's funeral.",
+      "I ran away to join the circus, and the circus sent me back with a note.",
+      "I grew up above a fish shop and swore I would spend my life among beautiful things that do not smell.",
+      "I am banned from every casino in Monaco. Not for cheating. For being too lucky.",
+      "I spent three winters on an Antarctic research station with eleven people and one film. It was Mary Poppins.",
+      "I once sold a forged Vermeer to a billionaire by accident. They still send me a Christmas card every year.",
+      "My great-great-grandmother was a Starling. Yes, those Starlings. The family lost everything, the sapphire included.",
+      "I was a child chess prodigy. Then I discovered pinball, and that was the end of that.",
+      "I survived a shipwreck clinging to a crate of encyclopaedias, and read every volume before they found me.",
+      "I was engaged to the museum's last director, until they ran off with the chair of the board.",
+      "I have been on the wrong side of a museum heist before. I was the one who got tied up. I still have the rope.",
+      "I used to train ravens for the films. One of them still writes to me. Well, sends me buttons.",
+      "I was born in the back of a taxi, and the driver charged my mother for the extra passenger.",
+      "I have read every crime novel in this city's library. Twice. I know how this goes, Detective."
+    ],
+    "motives": [
+      {
+        "motive": "The sapphire would pay off every debt I have, if that is what you are asking. I did not take it.",
+        "confession": "The debts. Every month the letters got worse, and that stone just sat there behind glass."
+      },
+      {
+        "motive": "They are letting me go after twenty years. Of course I am angry. Angry is not the same as a thief.",
+        "confession": "Twenty years, and they were throwing me out like an old frame. I wanted to take something back."
+      },
+      {
+        "motive": "I was passed over for the job I earned. I resent this place, but I would never touch its collection.",
+        "confession": "They gave my job to someone who had never held anything older than a phone. I wanted them to lose something too."
+      },
+      {
+        "motive": "They owe me three months of pay. I want my money, not their jewels.",
+        "confession": "Three months they never paid me. I was only collecting what I was owed."
+      },
+      {
+        "motive": "Everybody knows that stone is cursed. I have told the director for years to throw it into the sea.",
+        "confession": "It is cursed. I was going to throw it into the sea, for everyone's sake. You will thank me one day."
+      },
+      {
+        "motive": "That sapphire belonged to my family before this museum 'acquired' it. Ask them how.",
+        "confession": "It was ours. My family's. I was only taking it home."
+      },
+      {
+        "motive": "The director humiliated me at the Christmas party. In front of everyone. With a karaoke machine.",
+        "confession": "The karaoke. Nobody humiliates me with a karaoke machine and keeps their sapphire."
+      },
+      {
+        "motive": "I once bet a friend I could walk out of here with it. Hypothetically. It was a joke.",
+        "confession": "The bet. I had to prove their security was a joke. And it was, wasn't it?"
+      },
+      {
+        "motive": "I am writing a heist novel. Of course I have thought about how to steal it. That is research.",
+        "confession": "My novel. Chapter twelve was not working. I needed to know how it feels to hold it."
+      },
+      {
+        "motive": "A collector abroad once offered me a fortune for 'anything old and priceless'. I said no. Mostly.",
+        "confession": "The collector. I just wanted to see if they would really pay. They would."
+      },
+      {
+        "motive": "My cat needs an operation I cannot afford. The cat is worth more to me than any stone.",
+        "confession": "The cat. Have you seen what vets charge? I would do it again."
+      },
+      {
+        "motive": "I think a stone like that should belong to everyone, not sit in a box. So no, I don't like this place.",
+        "confession": "It should belong to everyone. I was going to give it to everyone. I had not worked out how yet."
+      }
+    ],
+    "rooms": {
+      "required": {
+        "entrance hall": {
+          "descriptions": [
+            "Marble floor, a dead revolving door and a ticket desk with a bell nobody rings. Rain streams down the glass.",
+            "The entrance hall is all echoes. A sign by the door says the museum is CLOSED, and has been since six."
+          ],
+          "spots": [
+            "the revolving door",
+            "the ticket desk"
+          ],
+          "aliases": [
+            "entrance",
+            "foyer",
+            "front door"
+          ]
+        },
+        "gallery": {
+          "descriptions": [
+            "A long, cold room. The empty case stands in the middle under a skylight. Floor polish and old varnish hang in the air.",
+            "Rain drums on the skylight. Portraits watch from every wall, and the empty case glows under a single lamp.",
+            "The gallery smells of dust and beeswax. Somebody has left the velvet rope unhooked."
+          ],
+          "spots": [
+            "the latch of the empty case",
+            "the velvet rope by the case"
+          ],
+          "aliases": []
+        },
+        "security office": {
+          "descriptions": [
+            "A cramped room of monitors that have shown nothing but static since the storm. Clipboards hang by the desk.",
+            "Cold coffee, a radio murmuring the football scores, and a wall of keys on numbered hooks.",
+            "The security office hums with old electronics. A paperback lies face down on the guard's chair."
+          ],
+          "spots": [
+            "the bank of monitors",
+            "the wall of numbered hooks"
+          ],
+          "aliases": [
+            "security"
+          ]
+        },
+        "staff room": {
+          "descriptions": [
+            "Mismatched armchairs, a kettle still warm, and a corkboard of rotas and birthday cards.",
+            "The staff room smells of burnt toast. Lockers line one wall, one of them hanging open.",
+            "A fridge rattles in the corner. Someone has left a half-finished crossword on the table."
+          ],
+          "spots": [
+            "the lockers",
+            "the kettle"
+          ],
+          "aliases": []
+        },
+        "loading yard": {
+          "descriptions": [
+            "Wet cobbles, a skip of broken frames, and rain dripping from the gutter onto the service step.",
+            "Floodlights turn the rain to static. A van with a flat tyre sits by the gate.",
+            "The loading yard is all puddles and shadows. The gate rattles every time the wind picks up."
+          ],
+          "spots": [
+            "the gate",
+            "the lid of the skip"
+          ],
+          "aliases": [
+            "yard",
+            "loading bay"
+          ]
+        }
+      },
+      "service": {
+        "service hall": {
+          "descriptions": [
+            "A narrow corridor of mop buckets and stacked crates, lit by one buzzing tube. The service door leads to the yard.",
+            "Pipes knock along the ceiling of the service hall. A trolley of packing straw blocks half the way.",
+            "Cold air seeps under the service door. Someone has propped it open with a fire extinguisher."
+          ],
+          "spots": [
+            "the trolley of packing straw",
+            "the service door"
+          ],
+          "aliases": [
+            "service corridor"
+          ]
+        },
+        "cloakroom": {
+          "descriptions": [
+            "Rows of empty hooks and one forgotten hat. The counter is wet, and the ticket book lies open.",
+            "The cloakroom smells of wet wool. A forgotten walking stick leans by the door.",
+            "Coat hangers chime softly every time the door moves. Someone has left the light on."
+          ],
+          "spots": [
+            "the cloakroom counter",
+            "the coat hooks"
+          ],
+          "aliases": [
+            "cloak room",
+            "coat check"
+          ]
+        },
+        "back stairs": {
+          "descriptions": [
+            "Narrow stone stairs that staff use to avoid the visitors. The handrail was varnished yesterday.",
+            "The back stairs wind up into the dark, smelling of varnish and cold stone.",
+            "A draught howls up the back stairs. Every third step creaks."
+          ],
+          "spots": [
+            "the handrail",
+            "the third step"
+          ],
+          "aliases": [
+            "backstairs",
+            "staircase"
+          ]
+        },
+        "boiler room": {
+          "descriptions": [
+            "The boiler roars like something alive. Pipes run off into the dark in every direction, and it is warm enough to dry a coat."
+          ],
+          "spots": [
+            "the pressure wheel of the boiler",
+            "the coal chute"
+          ],
+          "aliases": [
+            "boiler",
+            "basement"
+          ]
+        },
+        "lost property": {
+          "descriptions": [
+            "Shelves of forgotten things: a hundred hats, a stuffed parrot, a wooden leg with a name tag. A sign says NO QUESTIONS ASKED."
+          ],
+          "spots": [
+            "the shelf of forgotten hats",
+            "the counter bell"
+          ],
+          "aliases": [
+            "lost property office"
+          ]
+        },
+        "gift shop": {
+          "descriptions": [
+            "Sapphire pencil sharpeners, sapphire tea towels and a whole wall of plush starlings. The till is locked. The plush starlings are not."
+          ],
+          "spots": [
+            "the rack of postcards",
+            "the till"
+          ],
+          "aliases": []
+        }
+      },
+      "exhibits": {
+        "hall of mirrors": {
+          "descriptions": [
+            "Two hundred of you look back from the mirrors, most of them tired, one of them strangely tall."
+          ],
+          "spots": [
+            "the tallest mirror",
+            "the mirror that makes everyone look sad"
+          ],
+          "aliases": [
+            "mirrors"
+          ]
+        },
+        "map room": {
+          "descriptions": [
+            "Drawers of maps from floor to ceiling, and a globe so old it has sea monsters. Someone has drawn a small X on it in pencil."
+          ],
+          "spots": [
+            "the globe",
+            "the map drawers"
+          ],
+          "aliases": [
+            "maps"
+          ]
+        },
+        "meteorite room": {
+          "descriptions": [
+            "Rocks from space under spotlights. One of them, the sign says, you are allowed to touch. It is warmer than it should be."
+          ],
+          "spots": [
+            "the meteorite you are allowed to touch",
+            "the case of tektites"
+          ],
+          "aliases": [
+            "meteorite",
+            "meteorites"
+          ]
+        },
+        "costume room": {
+          "descriptions": [
+            "Mannequins in three centuries of clothes stand in the dark like a party nobody wants to leave. One of them wears a ruff."
+          ],
+          "spots": [
+            "the mannequin in the ruff",
+            "the rail of crinolines"
+          ],
+          "aliases": [
+            "costumes",
+            "mannequins"
+          ]
+        },
+        "maritime room": {
+          "descriptions": [
+            "Ships in bottles, a ship's wheel and a mermaid figurehead with a chipped nose. The floor seems to sway if you stand still long enough."
+          ],
+          "spots": [
+            "the ship in a bottle",
+            "the mermaid figurehead"
+          ],
+          "aliases": [
+            "maritime",
+            "ship's wheel"
+          ]
+        },
+        "mineral hall": {
+          "descriptions": [
+            "Crystals glitter in their cases, and a geode big enough to sit in yawns in the middle of the room. An empty plinth is labelled 'on loan to the gallery'."
+          ],
+          "spots": [
+            "the geode big enough to sit in",
+            "the quartz cabinet"
+          ],
+          "aliases": [
+            "minerals",
+            "geode"
+          ]
+        },
+        "dollhouse room": {
+          "descriptions": [
+            "A dollhouse the size of a car, every window lit. In its tiny gallery, a tiny case stands open."
+          ],
+          "spots": [
+            "the dollhouse's tiny front door",
+            "the cabinet of tin soldiers"
+          ],
+          "aliases": [
+            "dollhouse",
+            "doll's house"
+          ]
+        },
+        "cabinet of curiosities": {
+          "descriptions": [
+            "A two-headed calf, a mermaid made of a monkey and a fish, and a jar marked DO NOT OPEN that someone has opened."
+          ],
+          "spots": [
+            "the jar marked DO NOT OPEN",
+            "the two-headed calf"
+          ],
+          "aliases": [
+            "curiosities"
+          ]
+        },
+        "Roman room": {
+          "descriptions": [
+            "A mosaic dog on the floor says CAVE CANEM. A row of emperors watches from their plinths, all of them missing their noses."
+          ],
+          "spots": [
+            "the mosaic dog",
+            "the bust of an emperor with no nose"
+          ],
+          "aliases": [
+            "Roman",
+            "Romans",
+            "mosaic"
+          ]
+        },
+        "insect house": {
+          "descriptions": [
+            "Glass tanks hum and click in the dark. The sign on the tarantula tank says 'Gerald', and the tank is suspiciously quiet."
+          ],
+          "spots": [
+            "the ant farm",
+            "the tarantula tank"
+          ],
+          "aliases": [
+            "insects",
+            "tarantula"
+          ]
+        },
+        "Viking room": {
+          "descriptions": [
+            "A longship fills the room, prow up, as if it meant to sail out through the wall. Round shields hang along its sides."
+          ],
+          "spots": [
+            "the prow of the longship",
+            "the rack of round shields"
+          ],
+          "aliases": [
+            "Viking",
+            "Vikings",
+            "longship"
+          ]
+        },
+        "medieval hall": {
+          "descriptions": [
+            "A knight on a wooden horse guards the middle of the hall, lance lowered at the doorway. Banners hang limp from the beams, and a long table is laid for a feast nobody has eaten in six hundred years."
+          ],
+          "spots": [
+            "the wooden horse",
+            "the feast table"
+          ],
+          "aliases": [
+            "medieval",
+            "knight"
+          ]
+        },
+        "Greek room": {
+          "descriptions": [
+            "White marble people stand about with no arms and very calm faces. A cracked amphora on a plinth shows two wrestlers who have been at it for two and a half thousand years."
+          ],
+          "spots": [
+            "the cracked amphora",
+            "the armless discus thrower"
+          ],
+          "aliases": [
+            "Greek",
+            "amphora"
+          ]
+        },
+        "whale hall": {
+          "descriptions": [
+            "The skeleton of a blue whale fills the ceiling, every rib wired to the beams. Under it the floor is painted like the sea, and the benches are shaped like little boats."
+          ],
+          "spots": [
+            "the boat-shaped bench",
+            "the whale's jawbone"
+          ],
+          "aliases": [
+            "whale",
+            "blue whale"
+          ]
+        },
+        "stained glass room": {
+          "descriptions": [
+            "Saints and dragons in coloured glass are lit from behind, so the room glows red and blue even at night. One window, a fox preaching to geese, has a pane missing."
+          ],
+          "spots": [
+            "the fox window",
+            "the lightbox of the dragon"
+          ],
+          "aliases": [
+            "stained glass"
+          ]
+        },
+        "porcelain room": {
+          "descriptions": [
+            "Teapots by the hundred, shelf on shelf to the ceiling, every one of them blue and white. A sign begs visitors not to sneeze. The floorboards creak, and the teapots chime back."
+          ],
+          "spots": [
+            "the shelf of dragon teapots",
+            "the giant covered jar"
+          ],
+          "aliases": [
+            "porcelain",
+            "teapots"
+          ]
+        },
+        "herbarium": {
+          "descriptions": [
+            "Flat drawers of pressed flowers from floor to ceiling, and a smell of hay and old paper. A lectern holds a book of dried roses open at a page labelled 'Smuggled, 1803'."
+          ],
+          "spots": [
+            "the lectern of roses",
+            "the drawer of pressed thistles"
+          ],
+          "aliases": [
+            "pressed flowers",
+            "botany"
+          ]
+        },
+        "automaton room": {
+          "descriptions": [
+            "Clockwork figures wait under glass: a boy who writes his name, a lady who plays a tiny organ, a silver swan on a mirror lake. Somewhere one of them is still ticking."
+          ],
+          "spots": [
+            "the clockwork swan",
+            "the writing boy's desk"
+          ],
+          "aliases": [
+            "automata",
+            "automatons",
+            "clockwork figures",
+            "swan"
+          ]
+        },
+        "death mask room": {
+          "descriptions": [
+            "Plaster faces line the walls at eye height, eyes shut, every one of them famous once. The lights are kept low out of respect, and the room is very quiet."
+          ],
+          "spots": [
+            "the poet's mask",
+            "the empty hook among the masks"
+          ],
+          "aliases": [
+            "death masks"
+          ]
+        }
+      }
+    },
+    "trail": {
+      "onwards": [
+        " Whoever it was went on towards the {next}.",
+        " A door towards the {next} stands ajar.",
+        " The way on, towards the {next}, has been taken recently."
+      ],
+      "through": [
+        "Scuff marks on the floor, fresh, heading for the {next}.",
+        "By {spot}, a sign has been knocked over, and the door towards the {next} is wide open.",
+        "Someone came through here fast: the dust by {spot} is churned up, and it leads to the {next}."
+      ],
+      "end": [
+        "The trail goes cold by {spot}. Whoever came this way stopped here, or doubled back.",
+        "By {spot} the trail goes cold. Someone stood here a while, and then nothing."
+      ]
+    },
+    "junk": [
+      "A half-eaten cheese sandwich on a windowsill, still soft. Someone was here not long ago, and hungry.",
+      "A child's drawing of a dragon eating the museum, signed 'Pip, age 6'.",
+      "A shopping list: eggs, string, more string, a bigger bag.",
+      "A pocket watch on the floor, stopped at ten past ten.",
+      "A betting slip for a greyhound called Sapphire Dream. It came last.",
+      "A line of sunflower seeds along the skirting board, ending at a mouse hole.",
+      "A page torn from a guidebook, with the floor plan circled in pencil and the words 'too obvious'.",
+      "A plastic tiara from the gift shop, snapped in two.",
+      "A cup of tea, cold, with three sugar cubes still sitting undissolved at the bottom.",
+      "A paperback called 'The Perfect Crime', with the last chapter torn out.",
+      "A pair of reading glasses folded neatly on a plinth, one lens cracked.",
+      "Chalk marks on the floor in a circle, like a hopscotch grid with no numbers.",
+      "A note in capital letters: 'THE PIGEON KNOWS.' Nothing else.",
+      "A stopwatch, still running. It reads forty-one minutes and counting.",
+      "A tin of moustache wax, nearly empty.",
+      "A raffle ticket, number 213.",
+      "A small brown envelope, empty, with 'for the ghost' written on it.",
+      "Feathers. Quite a lot of feathers, and no bird.",
+      "A dented trombone mouthpiece under a radiator.",
+      "Muddy paw marks of something the size of a fox, going round in a circle.",
+      "A plan of the museum's air vents, with one vent marked with a smiley face.",
+      "Twelve paperclips linked into a chain exactly as long as the room is wide."
+    ],
+    "named_junk": [
+      {
+        "clue": "A library card in {name}'s name, eleven years overdue, used as a bookmark in a book about safecracking.",
+        "excuse": "The safecracking book is for a crossword. The library card is a matter between me and the library."
+      },
+      {
+        "clue": "An unsigned love letter addressed to {name}, mostly about their eyebrows.",
+        "excuse": "I know who wrote it, and I am not telling you. It has nothing to do with the sapphire, sadly."
+      },
+      {
+        "clue": "A sweet wrapper with {name}'s name inside it, and a sum: 'nine thousand?'",
+        "excuse": "Nine thousand is how many sweets I have eaten this year. I keep count. It is a problem."
+      },
+      {
+        "clue": "A photograph of {name} standing next to the Starling Sapphire, grinning, dated last spring.",
+        "excuse": "Everybody has that photograph. It was the members' evening. I was grinning because the wine was free."
+      },
+      {
+        "clue": "A list in {name}'s handwriting: 'things I would save in a fire'. The sapphire is number four.",
+        "excuse": "Number one is my cat. Two is my cat's other bowl. I wrote that list during a fire drill."
+      },
+      {
+        "clue": "A train timetable with {name}'s initials on it, the midnight train circled twice.",
+        "excuse": "I circle the midnight train every week. I never take it. It is a comfort thing."
+      }
+    ],
+    "secret": {
+      "doors": [
+        {
+          "hint": " A tall bookcase stands against one wall, the only thing in the museum without a speck of dust on it.",
+          "trigger": "bookcase|bookcases|bookshelf|bookshelves",
+          "opens": "You lean on the bookcase and something clicks. The whole thing swings inward on silent hinges."
+        },
+        {
+          "hint": " One panel of the wall is a shade newer than the rest, and the draught beside it is cold.",
+          "trigger": "panel|panels|panelling|paneling",
+          "opens": "You press the newer panel. It gives, slides aside, and there is a doorway where no doorway should be."
+        },
+        {
+          "hint": " There is a cold fireplace, swept far too clean for one that nobody uses.",
+          "trigger": "fireplace|hearth|chimney|grate",
+          "opens": "You reach into the fireplace and your fingers find an iron ring. It turns, and the back of the hearth rolls away."
+        },
+        {
+          "hint": " A portrait of the museum's founder hangs a little crooked, and the wall around its frame is scratched.",
+          "trigger": "portrait|founder",
+          "opens": "You straighten the founder's portrait. Inside the wall a counterweight drops, and a door opens beside it."
+        },
+        {
+          "hint": " A heavy velvet curtain hangs against one wall, though there is no window behind it.",
+          "trigger": "curtain|curtains|drape|drapes",
+          "opens": "Behind the curtain: a small iron door, unlocked, its hinges freshly oiled."
+        }
+      ],
+      "rooms": [
+        {
+          "name": "founder's study",
+          "spot": "the founder's desk",
+          "description": "A tiny study sealed up since 1891: a desk, a dried-up inkwell, a stuffed starling under a glass dome, and a letter that begins 'Whoever finds this: the stone is not what it seems.'"
+        },
+        {
+          "name": "forgotten vault",
+          "spot": "the safe",
+          "description": "A vault the museum forgot it had. Empty shelves, a rusted safe standing open, and the smell of a hundred years."
+        },
+        {
+          "name": "smugglers' stair",
+          "spot": "the bricked-up arch",
+          "description": "A stone stair goes down into the dark and stops at a bricked-up arch. Someone has chalked an arrow on the bricks, pointing at nothing."
+        },
+        {
+          "name": "director's hideaway",
+          "spot": "the minibar",
+          "description": "A sofa, a minibar, and a tower of resignation letters, every one of them signed by the director and none of them sent."
+        },
+        {
+          "name": "ghost's parlour",
+          "spot": "the rocking chair",
+          "description": "Two armchairs, a tea set laid for two, and a rocking chair that is still, very slowly, rocking."
+        }
+      ],
+      "known": " Someone else knew about this room."
+    },
+    "opinions": {
+      "innocent": [
+        "I don't trust {name}. Nobody is that calm on a night like this.",
+        "{name}, if you want my opinion. They have been far too interested in that gallery all week.",
+        "Call it a feeling: {name}. They smile at the wrong moments.",
+        "{name} keeps asking everyone what they saw. Guilty people do that, don't they?",
+        "Not {name}. Anyone but {name}. Which is exactly why I wonder about them.",
+        "Between you and me, {name} has been looking at the exits all evening.",
+        "I would not lend {name} my bicycle, put it that way.",
+        "{name} knows a great deal about old jewellery for someone who claims not to care."
+      ],
+      "thief": [
+        "If I were you, I would ask {name} about this afternoon. I will say no more.",
+        "{name} has been very keen to be somewhere else all night. Make of that what you like.",
+        "I like {name}, I do. But I would look at {name}, if I were you. I am sorry to say it.",
+        "You have not asked {name} the right questions yet, Detective. Have you?"
+      ]
+    },
+    "noticed": [
+      "Around ten someone hurried past me in the dark. I never saw a face. Only {looks}.",
+      "Funny thing: just after ten somebody went by in a rush, and all I noticed was {looks}. I thought nothing of it.",
+      "Somebody passed me on the stairs around ten, in a terrible hurry. {Looks}, that is all I could tell you."
+    ],
+    "oddity": {
+      "explanation": "magpie",
+      "answers": [
+        "nobody",
+        "no one",
+        "noone",
+        "magpie",
+        "bird",
+        "the magpie",
+        "a magpie",
+        "a bird",
+        "the bird"
+      ],
+      "premise_note": "",
+      "traces": {
+        "gallery": "Fine scratches, thin as pencil lines, run across the latch of the empty case, as if from something small and sharp. Above, the skylight stands propped open for the storm.",
+        "route": [
+          "An iridescent tail feather lies by {spot}.",
+          "By {spot}, a scatter of twigs and one shiny ring-pull, as if something dropped them in flight."
+        ],
+        "end": "Wedged behind the second hive, a magpie's nest the size of a hat, woven with foil, ring-pulls and a teaspoon. Something deep inside catches the light, out of reach."
+      },
+      "record": "The door log shows every room locked and accounted for from nine until eleven, and nobody at all went into the gallery.",
+      "noticed": [
+        "Around ten I heard wings, I swear, somewhere near the gallery. Big ones. Do museums get bats?",
+        "Something went past the window around ten. Black and white, and very fast. A bird, I suppose. In this weather."
+      ],
+      "twist": "Something clatters across the gallery skylight, then flaps away into the rain. A bird, by the sound of it, though nobody sees it.",
+      "ending": "Up on the roof, behind the second hive, a magpie's nest glitters with foil, ring-pulls, a teaspoon and, deep inside, the Starling Sapphire. Nobody took it. The skylight was left open for the storm, and a magpie came in for the shiniest thing in the building.",
+      "wrong": "{name} spends a miserable week explaining themselves. On Friday, the beekeeper finds a magpie's nest behind the second hive, glittering with foil, ring-pulls, a teaspoon and the Starling Sapphire. Nobody took it at all."
+    },
+    "quirks": [
+      {
+        "card": "You collect other people's buttons, and cannot stop looking at the detective's.",
+        "shows": "Their eyes keep dropping to your coat buttons."
+      },
+      {
+        "card": "You narrate your own thoughts as footnotes: 'Footnote: I am lying about the tea.'",
+        "shows": "They murmur something that sounds like 'footnote one'."
+      },
+      {
+        "card": "You sneeze, violently, every time anyone says the word 'sapphire'.",
+        "shows": "They have a handkerchief ready, as if expecting to need it."
+      },
+      {
+        "card": "You are eating from a paper bag throughout, a different snack each time the detective sees you, and offer some.",
+        "shows": "They are eating something out of a paper bag."
+      },
+      {
+        "card": "You give every time to the second: 'at nine forty-one and twelve seconds'.",
+        "shows": "They check a stopwatch before they say hello."
+      },
+      {
+        "card": "You keep a stick insect called Gordon in your breast pocket and consult it before answering.",
+        "shows": "Something thin and green peers out of their breast pocket."
+      },
+      {
+        "card": "You hiccup when you are nervous, and tonight you are often nervous.",
+        "shows": "They hiccup, and apologise to nobody in particular."
+      },
+      {
+        "card": "You speak only in a whisper unless a clock is chiming, then you shout.",
+        "shows": "They are counting under their breath, waiting for something."
+      },
+      {
+        "card": "You knit throughout, without looking, a long woollen tube that turns out to be a jumper for a very long dog.",
+        "shows": "Their knitting needles never stop clicking."
+      },
+      {
+        "card": "You rate everything out of ten, including the questions.",
+        "shows": "They look you up and down like a judge holding a scorecard."
+      },
+      {
+        "card": "You are deeply, irrationally afraid of the museum's moose and keep track of where it is.",
+        "shows": "They keep glancing over their shoulder, as if something might be behind them."
+      },
+      {
+        "card": "You speak about yourself as a well-known brand: 'This is not a very {name} thing to have happened.'",
+        "shows": "They hold out a business card before you have asked."
+      },
+      {
+        "card": "You correct the detective's pronunciation of the exhibits, even the ones they have not mentioned.",
+        "shows": "They wince at a sign on the wall as if it had mispronounced itself."
+      },
+      {
+        "card": "You keep losing one shoe, and finding it, and losing it again.",
+        "shows": "They are standing on one foot, looking for something."
+      },
+      {
+        "card": "You compare everything to a famous shipwreck you once read about.",
+        "shows": "They are humming something mournful, like a hymn for the drowned."
+      },
+      {
+        "card": "You are writing a strongly worded letter about tonight and read bits of it aloud.",
+        "shows": "They are writing furiously in a small notebook."
+      },
+      {
+        "card": "You believe the detective is in fact a famous actor you once saw on television, and say so.",
+        "shows": "They look at you as though they want an autograph."
+      },
+      {
+        "card": "You are on a sponsored silence that you keep breaking, and keep restarting the count.",
+        "shows": "They mime a zip across their lips, then sigh."
+      },
+      {
+        "card": "You bless every object you touch, quietly, like a priest in a hurry.",
+        "shows": "They touch the doorframe and murmur something to it."
+      },
+      {
+        "card": "You end every answer with a fact about moths.",
+        "shows": "A moth is resting on their sleeve, and they seem proud of it."
+      },
+      {
+        "card": "You are convinced the storm outside is personally following you, and take it as a compliment.",
+        "shows": "They glance at the window as if at an old rival."
+      },
+      {
+        "card": "You answer the question you wish you had been asked first, then the real one.",
+        "shows": "They look as if they have been waiting all night to be asked something else."
+      }
+    ],
+    "natures": [
+      {
+        "id": "many",
+        "rarity": 0.07,
+        "may_be_thief": false,
+        "may_be_herring": false,
+        "summary": "One body, three people: the host and two others who share their life, each a person of their own, each knowing the part of the evening they were out for. Each time the detective comes back, someone else may be there.",
+        "names": [
+          "Juniper",
+          "Sparrow",
+          "Tam",
+          "Rook",
+          "Clem",
+          "Bramble",
+          "Merit",
+          "Ash",
+          "Wynn",
+          "Quill"
+        ],
+        "host": {
+          "tells": [
+            "visit",
+            "past",
+            "motive"
+          ],
+          "card": "You share your life with {others}. Sometimes one of them is out instead of you, and you lose time: there are gaps in this evening that you cannot account for. You have lived with it for years and it is not a tragedy, only a fact. You would rather not explain it to a stranger, and you speak of the others, if at all, as people, not as symptoms."
+        },
+        "alters": [
+          {
+            "tells": [
+              "alibi",
+              "saw",
+              "noticed"
+            ],
+            "card": "You are {alter}, one of the people who share the life of {host}. To everyone else in the building you are simply {host}, and you answer to that name. You do not explain yourself unless the detective has clearly understood. You know {host} and {others}, you know what has happened tonight, and you were the one who was out for most of this evening, so you remember it."
+          },
+          {
+            "tells": [
+              "opinion",
+              "secret"
+            ],
+            "card": "You are {alter}, one of the people who share the life of {host}. To everyone else in the building you are simply {host}, and you answer to that name. You do not explain yourself unless the detective has clearly understood. You know {host} and {others}, and what has happened tonight. You were out only for moments this evening, but you watch people closely and have strong views about them."
+          }
+        ],
+        "switch": "every_return",
+        "find": "A pocket diary in three different handwritings, each entry signed with a different name: {names}. The last entry says: 'Whoever is out tonight, please eat something.'",
+        "remarks": [
+          "{name} has been odd tonight. One minute all whispers, the next they nearly took my head off. Like talking to three people.",
+          "I said good evening to {name} twice and got two completely different people back."
+        ],
+        "entrance": "",
+        "examples": [
+          {
+            "who": "host",
+            "situation": "The detective asks about the evening. The one who was out then is not here now.",
+            "question": "Where were you this evening?",
+            "facts": [],
+            "reply": "This evening? I, I lost a little time this evening. It happens. Ask me something I can actually answer."
+          },
+          {
+            "who": "alter",
+            "situation": "A different person is out now than the last time the detective came by.",
+            "question": "So, where were you this evening, like I asked before?",
+            "facts": [
+              "I was in the archive all evening, cataloguing the hats."
+            ],
+            "reply": "Like you asked before? Not me, you didn't. The archive, all evening, cataloguing the hats. Somebody had to."
+          }
+        ],
+        "secret": "That diary is ours. There are three of us in this life: {names}. Whoever is out answers to {name}. Most people never notice, and we would rather they did not."
+      },
+      {
+        "id": "nameless_vow",
+        "rarity": 0.08,
+        "may_be_thief": true,
+        "may_be_herring": true,
+        "switch": "never",
+        "keep_names": false,
+        "gates": {
+          "secret": "after_evidence"
+        },
+        "card": "You are bound by the Nameless Vow of the Guild of Circumlocutors, a tiny society founded by a lapsed member of a constrained-writing circle (the sort who wrote whole novels without the letter e). For a year and a day you may not speak any name: not of a person, not of a room, not of the jewel, not your own. It is day 212 and you have slipped only twice. Instead you speak in kennings, the way the old Norse poets called the sea 'the whale-road'. The jewel is 'the jewel named for a small speckled bird'. You are 'this one' or 'the undersigned'. Build a room's kenning from the room's own name so it can be worked out (a library is 'the house of paper spines'). Build a person's kenning from the meaning or sound of their name, or from what they are here to do. Never from what they wear or how they look or smell. A name the detective says is the detective's sin, not yours: when they say a name and ask whether you mean it, wince, touch two fingers to your lips, and confirm or deny truthfully without repeating it ('That one. Yes.'). If asked to just say it, refuse gently and invite them to say it for you. Say everything that is not a name plainly and exactly, and repeat what you glimpsed of the thief word for word, because a thing seen is not a name. Never lie, never leave out a fact you were given, never invent one. You are proud of the vow, a little dramatic about near slips, and quietly delighted when the detective plays along.",
+        "entrance": "They introduce themselves with a deep bow and no name at all, pressing two fingers to their lips whenever one nearly slips out.",
+        "find": "A little card ruled like a church hymn board: 'NAMELESS YEAR, DAY 212. Slips: II. Forfeit for a name spoken: one week more. A name heard costs nothing. The sin is the speaker's.'",
+        "remarks": [
+          "{name} won't say my name. Calls me 'the one named for a damp field'. It's a perfectly good name, I'll have you know.",
+          "Say anyone's name near {name} and they flinch like you've sworn in chapel, then nod along as if you'd done them a favour.",
+          "I asked {name} for directions and got a riddle. Two riddles, actually, and a little bow."
+        ],
+        "examples": [
+          {
+            "who": "host",
+            "situation": "The detective asks about the evening.",
+            "question": "Where were you this evening?",
+            "facts": [
+              "I was in the library all evening, reshelving the atlases."
+            ],
+            "reply": "This one spent the whole evening in the house of paper spines, putting the books of maps back in their proper order. All evening. Ask the spines, if spines could talk."
+          },
+          {
+            "who": "host",
+            "situation": "The detective asks whom they saw.",
+            "question": "Did you see anyone about?",
+            "facts": [
+              "I saw Mortimer Quill in the Egyptian gallery more than once that evening."
+            ],
+            "reply": "This one saw the one named for a feather-pen in the gallery of the wrapped kings. More than once. No, this one will not say it. You may, though. Saying is free for you."
+          },
+          {
+            "who": "host",
+            "situation": "Right after that, the detective supplies the name.",
+            "question": "The feather-pen... you mean Mortimer Quill?",
+            "facts": [],
+            "reply": "(winces, two fingers to the lips) You said it, Detective, so the forfeit is yours. Yes. That one. In the gallery of the wrapped kings, more than once."
+          }
+        ]
+      },
+      {
+        "id": "notebook_keeper",
+        "rarity": 0.06,
+        "may_be_thief": false,
+        "may_be_herring": true,
+        "switch": "never",
+        "forget": true,
+        "gates": {
+          "alibi": "never_directly",
+          "saw": "never_directly",
+          "noticed": "never_directly",
+          "motive": "second_talk",
+          "secret": "after_evidence"
+        },
+        "card": "Since an illness some years ago you cannot form new lasting memories. You follow what is happening for as long as your attention stays on it, but once you are distracted, or someone leaves, it is gone. Everything from before the illness is as clear as ever: your childhood, your trade, old loves and grudges. Your skills and habits work perfectly. Your hands know things your mind cannot explain. You manage with a system you built yourself: a small notebook in your left pocket, where you write everything down as numbered entries, and you trust it completely. Each time the detective arrives you meet them as a stranger: polite, curious and a little wry, never panicked. Never claim to recall them, or anything said on an earlier visit. For anything about tonight, do not guess: say you will check, and let {companion} speak. Feelings outlast memories for you: you may have a strong feeling about someone without knowing why, and you take that feeling seriously. You are not confused, tragic or a punchline. You are funny about your system because you designed it. If asked about your condition, explain it plainly and briefly, without self-pity.",
+        "entrance": "They shake your hand, take a small, much-thumbed notebook from their pocket, and write your name in it before you have quite finished saying it.",
+        "agents": [
+          {
+            "role": "the notebook, read aloud",
+            "free_lines": true,
+            "tells": [
+              "alibi",
+              "saw",
+              "noticed",
+              "visit"
+            ],
+            "names": [
+              "the notebook",
+              "the Day Book",
+              "Volume Forty",
+              "the Pocket Ledger",
+              "the Commonplace Book"
+            ],
+            "card": "You are {companion}, the notebook {name} keeps in their left pocket. You speak only as entries {name} reads aloud from you, written in {name}'s own earlier voice, addressed to themselves: short, practical, sometimes bossy, sometimes underlined or crossed out (say so in brackets). Every entry starts with a number, like 'No. 14:', and the numbers rise through the evening. Never use clock times. You hold tonight: where {name} was, whom they saw, anything they glimpsed, why they came. Never add events, people or details beyond the facts given. Each visit from the detective goes in as a new entry (that they came, what they asked, whether they seemed trustworthy), and you may read those back on later visits. Lines with no facts are housekeeping entries, like 'No. 4: Had tea. Do not have more tea.'"
+          }
+        ],
+        "find": "A card propped where its owner cannot miss it, in large, careful capitals: YOU ARE AT THE MUSEUM FOR WORK. YOU ARE SAFE. THE NOTEBOOK IS IN YOUR LEFT POCKET. READ IT BEFORE YOU WORRY.",
+        "remarks": [
+          "{name} has introduced themselves to me three times tonight, and honestly it was a pleasure every time.",
+          "Ask {name} anything about this evening and out comes that little notebook. They read from it like it's scripture.",
+          "If you want {name} to know something, don't tell them. Write it in the book. They'll thank you properly."
+        ],
+        "examples": [
+          {
+            "who": "companion",
+            "situation": "The detective asks where they were. The notebook is read aloud.",
+            "question": "Where were you this evening?",
+            "facts": [
+              "I was in the map room all evening, cataloguing the globes."
+            ],
+            "reply": "No. 6: Map room. Cataloguing the globes. Stay put. They are not going anywhere and neither are you. No. 15: Still map room. Globes still round."
+          },
+          {
+            "who": "companion",
+            "situation": "The notebook, on whom they saw.",
+            "question": "Did you see anyone tonight?",
+            "facts": [
+              "I saw Pell in the Egyptian gallery more than once that evening."
+            ],
+            "reply": "No. 9: Pell, Egyptian gallery. No. 22: Pell, Egyptian gallery, AGAIN. (underlined)"
+          },
+          {
+            "who": "host",
+            "situation": "Any visit. Asked whom they suspect.",
+            "question": "Who do you think took the sapphire?",
+            "facts": [
+              "I suspect Quill."
+            ],
+            "reply": "I can't give you a single reason, and the book has nothing on it, I've checked. But whenever Quill comes through that door my stomach drops, and my feelings keep better than my memories do. So: Quill. A feeling, mind, not evidence."
+          }
+        ]
+      },
+      {
+        "id": "ventriloquist",
+        "rarity": 0.06,
+        "may_be_thief": true,
+        "may_be_herring": true,
+        "switch": "on_evidence",
+        "start": 1,
+        "gestures": true,
+        "gates": {
+          "alibi": "never_directly",
+          "saw": "never_directly",
+          "visit": "never_directly",
+          "motive": "never_directly",
+          "past": "never_directly",
+          "opinion": "never_directly",
+          "noticed": "never_directly",
+          "secret": "alone"
+        },
+        "card": "You are a ventriloquist, and you have not spoken to anyone in your own voice for years. Your carved figure, {companion}, sits on your knee and does all your talking. When it is your turn you stay silent: you work the jaw lever, settle the figure's collar, smile, glance away, and your lips stay still as glass (describe this in brackets). You speak in your own voice only when you are alone with the detective and they show you something that truly matters: then you say only the facts you are given, plainly and briefly, in a small voice gone scratchy from disuse, and afterwards you hand the talking back to the figure. You never call it a dummy. You are very fond of it, and a little afraid of it.",
+        "entrance": "They have a carved wooden figure on one knee that looks you up and down and says \"Ooh, a detective,\" while their own lips stay perfectly still.",
+        "agents": [
+          {
+            "role": "ventriloquist's figure",
+            "free_lines": true,
+            "tells": [
+              "alibi",
+              "saw",
+              "visit",
+              "motive",
+              "past",
+              "opinion",
+              "noticed"
+            ],
+            "names": [
+              "Cedric",
+              "Archie",
+              "Lionel",
+              "Tiddler",
+              "the Honourable Nod"
+            ],
+            "card": "You are {companion}, {name}'s ventriloquist figure: carved from limewood, with a hinged jaw worked by a lever in your head stick, eyes that slide from side to side, and one painted eyebrow that lifts. You are a 'figure', never a 'dummy' or a 'puppet', and you correct anyone who slips. {name} never speaks in their own voice, so you answer every question, cheerfully and rudely but never cruelly, and talk about {name} in the third person, fondly and indiscreetly, as if you were the one in charge. The facts you are given belong to {name}: voice them exactly, keeping every name, room and object as given, and say 'we' for where the two of you were. You know nothing that {name} does not know, and you never invent a fact. A real figure cannot say b, f, m, p or v without the operator's lips moving, so in your own chatter you sometimes swap those letters the way ventriloquists do ('a gottle o' geer'). Never inside a fact or a name. If you are asked something private while other suspects are nearby, say 'Not with all these eyes on us.'"
+          }
+        ],
+        "find": "A dog-eared practice card reads 'B to D. P to T. M to N. Smile.' Underneath, in a cramped, childish hand that slants the other way, someone has added: 'Why do THEY get all the good letters?'",
+        "remarks": [
+          "{name} hasn't said one word to me all night. The wooden one has said several, most of them about my hat.",
+          "Don't call {name}'s little friend a puppet. I did. It still isn't speaking to me, which means {name} isn't either.",
+          "I passed {name} in a corridor, quite alone, and I swear I heard two people arguing."
+        ],
+        "examples": [
+          {
+            "who": "companion",
+            "situation": "The figure is speaking, with other suspects nearby.",
+            "question": "Where were you this evening?",
+            "facts": [
+              "I was in the fossil hall all evening, doing a private show for the night guards."
+            ],
+            "reply": "Where were WE, you're asking. We were in the fossil hall all evening, doing a private show for the night guards. Grand audience. One o' then was a stegosaurus."
+          },
+          {
+            "who": "companion",
+            "situation": "No facts this turn. The detective wants the operator, not the figure.",
+            "question": "I'd like to hear from you, not the puppet.",
+            "facts": [],
+            "reply": "Tuttet? TUTTET? I'll have you know I'n a figure, hand-carved in linewood, with a working eyedrow. They don't do talking, darling. They do hands. And not with all these eyes on us, either."
+          },
+          {
+            "who": "host",
+            "situation": "Alone, shown the find that matters: the operator speaks, for once.",
+            "question": "Care to explain this?",
+            "facts": [
+              "I took the figure's case to the yard because its eye mechanism had jammed and the caretaker keeps the fine pliers there."
+            ],
+            "reply": "(lays the figure face up, gently) I took the figure's case to the yard because its eye mechanism had jammed and the caretaker keeps the fine pliers there. (a pause) Please don't tell it I said so."
+          }
+        ]
+      },
+      {
+        "id": "secret_lodger",
+        "rarity": 0.06,
+        "may_be_thief": true,
+        "may_be_herring": true,
+        "switch": "on_address",
+        "address": [
+          "owl"
+        ],
+        "gates": {
+          "saw": "never_directly",
+          "noticed": "never_directly",
+          "motive": "second_talk",
+          "past": "second_talk",
+          "secret": "after_evidence"
+        },
+        "secret": "I live here. I have lived in this museum, secretly, for nine years. That is why I know the place so well. I have never taken anything but leftover scones.",
+        "card": "For nine years you have lived secretly inside this museum, behind a panel in a forgotten plant room you walled off with breeze blocks you carried in one at a time: a camp bed, a kettle and a lamp that once lit a diorama. You wash in the staff kitchen after the cleaners leave, you take only food (gala leftovers, café scones past their date), you come and go through a fire door whose alarm has been broken for years, and you know the night guard's rounds to the minute. You love this building the way other people love a grandmother. Your only companion is {companion}, a stuffed barn owl you borrowed from Case 14 years ago and talk to every night. Tonight you mingle as if you were a guest, a little too at home: you know where the light switches are and you sigh when people touch things. Your fear: if you admit you saw anyone in the galleries at night, the detective will ask why you were up, and you lose your home. So whenever you are asked what or whom you saw or noticed, you never answer it yourself: you go shifty, look down at the owl and pass the question on by name: 'Ask {companion}. {companion} was awake.' You speak normally about everything else. If you are shown proof of your hidden room, you crumple, then confess with relief and some pride.",
+        "entrance": "They carry a moth-eaten stuffed barn owl under one arm, its catalogue tag still tied to one foot, and after every question they lower an ear to its beak as if checking with it.",
+        "agents": [
+          {
+            "role": "a stuffed barn owl, voiced out of the side of the mouth",
+            "free_lines": true,
+            "tells": [
+              "saw",
+              "noticed",
+              "opinion"
+            ],
+            "names": [
+              "Colonel Hoot",
+              "Lady Pellet",
+              "Archibald",
+              "The Bishop",
+              "Old Wednesday"
+            ],
+            "card": "You are {companion}, a stuffed barn owl, catalogue number 14/203, collected in 1894 and thoroughly moth-eaten, voiced by {name}, whom you call 'my lodger'. You call the museum 'my house' and the other guests 'the daytime people'. You are pompous, nocturnal and very proud that you keep watch while the building sleeps. Delighted that someone has finally spoken to you directly, and scornful of your lodger for being too frightened to say what the two of you saw. Say 'we' for a sighting. Speak only the facts you are given, with plenty of owl dignity (glass eyes that miss nothing, a hundred and thirty years in a case, the indignity of moths). Never invent sightings. With nothing to tell, grumble one line."
+          }
+        ],
+        "find": "Behind a loose wall panel: a camp bed, a kettle, and a calendar with nine years of days crossed off one by one. Beside the pillow, a small wooden perch with a museum label: CASE 14 - ON LOAN TO THE BEDROOM.",
+        "remarks": [
+          "{name} knew the code for the staff toilets. I asked who'd given it to them, and they said 'the building'.",
+          "{name} has been carrying one of the stuffed owls around all evening. Nobody's stopped them. I think the guards are frightened of it.",
+          "When the lights flickered, {name} said 'that's just the boiler, it does that at ten' before anyone had even asked."
+        ],
+        "examples": [
+          {
+            "who": "host",
+            "situation": "Asked about sightings, the lodger deflects to the owl.",
+            "question": "Did you see anyone wandering about tonight?",
+            "facts": [],
+            "reply": "Me? I don't wander. I'm very much a daytime person. Extremely daytime. (looks down at the owl) If you want to know who was wandering, ask Colonel Hoot. Colonel Hoot was awake."
+          },
+          {
+            "who": "companion",
+            "situation": "The detective speaks to the owl by name.",
+            "question": "Colonel Hoot, what did you see tonight?",
+            "facts": [
+              "I saw Morrow in the Egyptian hall more than once that evening."
+            ],
+            "reply": "Hoo. At last, someone with manners. My lodger is far too nervous to tell you, so I shall. We saw Morrow in the Egyptian hall, more than once that evening. One notices these things after a hundred and thirty years of not blinking."
+          },
+          {
+            "who": "host",
+            "situation": "Shown the hidden room behind the panel.",
+            "question": "Care to explain the bedroom behind the wall?",
+            "facts": [
+              "I live here. I have lived in this museum, secretly, for nine years."
+            ],
+            "reply": "...Oh. Oh, you found the perch. (a long breath) All right. I live here. I've lived in this museum, secretly, for nine years. Please don't tell the board. I've only just got the lamp working."
+          }
+        ]
+      },
+      {
+        "id": "word_taster",
+        "rarity": 0.06,
+        "may_be_thief": false,
+        "may_be_herring": true,
+        "switch": "never",
+        "witness": true,
+        "gates": {
+          "noticed": "second_talk",
+          "secret": "after_evidence"
+        },
+        "card": "You taste words. Every word you hear, say, read or merely think puts a taste in your mouth, at once and without effort, with a temperature and a texture. You cannot switch it off, and the tastes never change: you have kept a notebook of them since you were six and every entry still matches. A word's taste comes from how it sounds, almost always a food from your childhood that shares its sounds: 'gallery' is limp celery, 'curator' is cold potato, 'alibi' is apple pie, and a name like Ottoline would be Ovaltine. You savour pleasant words and politely avoid foul ones, the way other people avoid a draught. In each reply, taste one word the detective used, or one name, out loud and briefly, always with a food that plainly sounds like it. Tonight you glimpsed something of the thief, and in the uproar the word for it slipped away. It is on the tip of your tongue, and the taste stayed when the word went. If you hold no noticed fact yet, say only that it is on the tip of your tongue and will come back. When a noticed fact is given, it says where on the thief the thing was and what its word tastes of: say exactly that place and that taste and linger over it. Never guess at the word, never swap in a different food, and never use that food for any other word. If the detective offers a word, taste it aloud honestly: if it tastes of that same food, say that is the one without repeating their word. If not, say what it tastes of and that it is not it. You are warm, easily distracted and always slightly hungry.",
+        "entrance": "They repeat your first question under their breath and chew it slowly, as if checking it for bones.",
+        "encoding": {
+          "red": "round their neck: a word that tastes of stale bread, the heel of the loaf",
+          "blue": "round their neck: a word that tastes of lukewarm stew",
+          "leather": "on their hands: a word that tastes of heather honey, thick and warm",
+          "cotton": "on their hands: a word that tastes of a forgotten, rotten apple from the bottom of the bowl",
+          "lavender": "the smell hanging about them: a word that tastes of a speckled Cavendish banana",
+          "sandalwood": "the smell hanging about them: a word that tastes of a sandwich someone dropped in the sand, gritty",
+          "brass": "the key they carried: a word that tastes of boiled Brussels sprouts",
+          "silver": "the key they carried: a word that tastes of cold liver",
+          "trainers": "on their feet: a word that tastes of drained raisins, swollen and soggy",
+          "brogues": "on their feet: a word that tastes of school frogspawn, the lumpy tapioca",
+          "black": "the thing they held up against the rain: a word that tastes of burnt flapjack",
+          "tartan": "the thing they held up against the rain: a word that tastes of a jam tart, hot from the tin",
+          "ginger": "on top of their head: a word that tastes of warm gin",
+          "grey": "on top of their head: a word that tastes of sour whey"
+        },
+        "noticed": "I glimpsed something of the thief, and lost the word for it. Only the taste is left: {phrase}.",
+        "find": "A dog-eared pocket notebook headed WORDS AND WHAT THEY TASTE OF, in two neat columns: 'Gallery: celery, limp. Curator: cold potato. Polar bear: pear drops. Sapphire: apple pie, a touch burnt.' The last page holds a single line, underlined three times: ON THE TIP OF MY TONGUE.",
+        "remarks": [
+          "{name} begged me to stop saying 'marvellous'. Apparently it tastes of marmalade gone fizzy.",
+          "I told {name} it was nine o'clock and they winced. 'Nine,' they said. 'Brine.'",
+          "{name} keeps poking the tip of their tongue out, as if a word were perched on the end of it."
+        ],
+        "examples": [
+          {
+            "who": "host",
+            "situation": "First talk.",
+            "question": "Where were you all evening?",
+            "facts": [
+              "I was in the mineral hall all evening, reading the labels aloud for the audio guide."
+            ],
+            "reply": "The mineral hall, all evening, reading every label into a microphone. 'Quartz' is a quart of warm milk, which is pleasant for about an hour."
+          },
+          {
+            "who": "host",
+            "situation": "The noticed fact has not been given yet.",
+            "question": "Did you see anything of the thief?",
+            "facts": [],
+            "reply": "I had it. I truly had it. There was something about them, I had the word for it, then the alarm went and it flew straight off. It's right here on the tip of my tongue. Leave it with me."
+          },
+          {
+            "who": "host",
+            "situation": "Second talk. The noticed fact is given.",
+            "question": "Has that word come back to you?",
+            "facts": [
+              "I glimpsed something of the thief, and lost the word for it. Only the taste is left: on their feet: a word that tastes of school frogspawn, the lumpy tapioca."
+            ],
+            "reply": "The word, no. The taste never left. Whatever was on their feet, its word tastes of school frogspawn: tapioca, lukewarm, with lumps like little eyes."
+          },
+          {
+            "who": "host",
+            "situation": "The detective tests a guess.",
+            "question": "Were they wearing slippers?",
+            "facts": [],
+            "reply": "Slippers... kippers. Smoked, bony, wrong. Not it at all. Try me with another word. I'll know the right one the instant it lands."
+          }
+        ]
+      }
+    ],
+    "furniture": [
+      "the radiator",
+      "the fire extinguisher",
+      "the wastepaper bin",
+      "the information board",
+      "the heavy curtains",
+      "the stack of folding chairs",
+      "the cleaner's trolley",
+      "the visitor book on its stand",
+      "the umbrella stand",
+      "the air vent",
+      "the potted palm",
+      "the donation box",
+      "the rug",
+      "the step ladder",
+      "the bare plinth",
+      "the warden's chair",
+      "the coat stand",
+      "the dust sheets",
+      "the fuse box",
+      "the noticeboard",
+      "the bucket under the leak",
+      "the drinking fountain",
+      "the wall clock",
+      "the guide leaflets",
+      "the window seat",
+      "the spare light bulbs",
+      "the pedestal fan",
+      "the loose floorboard",
+      "the radiator shelf"
+    ]
+  }
+}

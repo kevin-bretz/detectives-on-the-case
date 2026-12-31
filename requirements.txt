@@ -1,0 +1,4 @@
+rich>=13
+pyfiglet>=1.0
+vaderSentiment>=3.3
+anthropic>=2.0
